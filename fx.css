@@ -156,3 +156,12 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-6px);transi
 .trio .ia::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,61,.5),transparent 70%);animation:bob 4s ease-in-out infinite}
 .trio .ia b{color:#ffd9bf}
 @media(max-width:600px){.trio{grid-template-columns:1fr}}
+
+/* Mobile : 4 icônes sociales sur une seule ligne, sous les boutons */
+@media(max-width:900px){
+  .hero-social .socials{flex-wrap:nowrap;gap:10px}
+  .hero-social .soc{width:38px;height:38px;border-radius:12px}
+  .hero-social .soc svg{width:18px;height:18px}
+  .hero-left{bottom:68px}
+  .hero-social{bottom:12px}
+}
