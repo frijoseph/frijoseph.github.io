@@ -44,8 +44,8 @@ const PROFILE = {
   values: ["Données fiables, performantes et sécurisées", "Du besoin métier à la mise en production", "IA et automatisation utiles, pas décoratives", "Solutions éprouvées par de vrais utilisateurs"],
   socials: [
     { key: "github", label: "GitHub", url: "https://github.com/frijoseph" },
-    { key: "linkedin", label: "LinkedIn", url: "#" },
-    { key: "facebook", label: "Facebook", url: "#" },
+    { key: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/mfrijoseph/" },
+    { key: "facebook", label: "Facebook", url: "https://www.facebook.com/mfrijoseph" },
     { key: "whatsapp", label: "WhatsApp", url: "https://wa.me/2250757961351" }
   ]
 
