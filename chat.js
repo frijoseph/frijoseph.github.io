@@ -133,7 +133,7 @@
       <a href="mailto:${esc(PROFILE.email)}"><span>✉️</span>${esc(PROFILE.email)}</a>
       <a href="tel:${esc(tel)}"><span>📞</span>${esc(PROFILE.phone)}</a>
       <a href="${esc(PROFILE.whatsapp)}" target="_blank" rel="noopener"><span>💬</span>WhatsApp</a>
-      ${window.socialsHTML ? window.socialsHTML("cc") : ""}
+      ${window.socialsHTML ? window.socialsHTML("cc").replace(/<a [^>]*soc-whatsapp[^>]*>.*?<\/a>/s, "") : ""}
     </div>`;
   }
 
