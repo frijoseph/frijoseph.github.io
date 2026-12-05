@@ -24,7 +24,7 @@ $("#hero").innerHTML = `
   <div class="hero-right">
     <div class="avatars"><span>S</span><span>M</span><span>C</span><span>+</span></div>
     <p><b>${esc(PROFILE.available)}</b><br>${esc(PROFILE.location)}</p>
-    <div class="mini"><div><b>${STATS[0].value}</b>solutions</div><div><b>${STATS[1].value}${STATS[1].suffix}</b>sociétés</div><div><b>${(STATS[2].value/1000)}K+</b>utilisateurs</div></div>
+    <div class="mini"><div><b>${STATS[0].value}</b>solutions</div><div><b>DBA</b>Oracle · SQL</div><div><b>IA</b>agents</div></div>
   </div>`;
 
 /* Portrait : détourage PNG idéal, sinon JPG, sinon emplacement */
@@ -47,19 +47,20 @@ $("#hero").innerHTML = `
 })();
 
 /* Bandeau défilant */
-const bandItems = STATS.map(s => `<span><b>${s.value}${esc(s.suffix)}</b>&nbsp;${esc(s.label)}</span>`);
+const bandItems = STATS.map(s => `<span><b>${s.text ? esc(s.text) : s.value + esc(s.suffix)}</b>&nbsp;${esc(s.label)}</span>`);
 $("#band").innerHTML = `<div>${[...bandItems, ...bandItems, ...bandItems, ...bandItems].join("")}</div>`;
 
 /* ---------- À propos ---------- */
 $("#apropos").innerHTML = `
   <p class="label mono">À propos</p>
   <div>
-    <p class="about-text">Salut, je suis <em>${esc(PROFILE.name)}</em>. ${esc(PROFILE.about[0])} <span class="muted">${esc(PROFILE.about[1])} ${esc(PROFILE.about[2] || "")}</span></p>
-    <ul class="values">${PROFILE.values.map(v => `<li>${esc(v)}</li>`).join("")}</ul>
+    <h2 class="about-title rv">Je ne livre pas du code.<br><span class="shine">Je livre des résultats.</span></h2>
+    <p class="about-sub rv">${esc(PROFILE.about[0])}</p>
+    <div class="pillars">${PROFILE.pillars.map((p, i) => `<div class="pillar rv" style="--i:${i}"><span class="pi">${p.icon}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><i class="bar"></i></div>`).join("")}</div>
     <div class="cta"><a href="#contact" class="btn primary">Démarrer un projet ↗</a><a href="#projets" class="btn ghost">Voir mes projets</a></div>
   </div>`;
 
-const TECH = ["Oracle", "Oracle APEX", "SQL Server", "MySQL", "PL/SQL", "T-SQL", "Agents IA", "Chatbots", "Laravel", "Flutter", "Vue 3", "WhatsApp API", "Paystack", "Wave · Orange · MTN · Moov"];
+const TECH = ["Oracle", "SQL Server", "MySQL", "PL/SQL", "Flutter", "React", "React Native", "Vue.js", "Laravel", "API REST", "Agents IA", "Chatbots", "WhatsApp API", "Paystack", "Wave · Orange · MTN · Moov"];
 $("#logos").innerHTML = TECH.map(t => `<span>${esc(t)}</span>`).join("");
 
 /* ---------- Réalisations (grille décalée) ---------- */
@@ -126,8 +127,8 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDetai
 
 /* ---------- Énoncé + chiffres ---------- */
 $("#detail").innerHTML = `<p class="label mono">Preuves</p>
-  <div><h2>Des systèmes critiques, testés et documentés : leur fiabilité se mesure en chiffres, pas en promesses.</h2>
-  <ul class="stats">${STATS.map(s => `<li><strong data-count="${s.value}" data-suffix="${esc(s.suffix)}">0</strong><span>${esc(s.label)}</span></li>`).join("")}</ul></div>`;
+  <div><h2>Des systèmes critiques, testés et documentés : la fiabilité se prouve, elle ne se promet pas.</h2>
+  <ul class="stats">${STATS.map(s => `<li>${s.text ? `<strong class="txt">${esc(s.text)}</strong>` : `<strong data-count="${s.value}" data-suffix="${esc(s.suffix)}">0</strong>`}<span>${esc(s.label)}</span></li>`).join("")}</ul></div>`;
 
 /* ---------- Services, compétences, parcours ---------- */
 $("#services-grid").innerHTML = SERVICES.map(s => `<div class="service rv"><span class="ico">${s.icon}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join("");

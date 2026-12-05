@@ -14,8 +14,7 @@
     <div class="profil-text rv">
       <p class="label mono">Qui suis-je</p>
       <h2>Un expert qui comprend votre métier avant de parler technique.</h2>
-      <p>${PROFILE.about[1]}</p>
-      <p>${PROFILE.about[2]}</p>
+      <p>${PROFILE.about[1]} ${PROFILE.about[2]}</p>
       <div class="trio">
         <div><b>🗄️ Données</b><span>Oracle · SQL Server · MySQL</span></div>
         <div><b>🖥️ Applications</b><span>Web · mobile · hors-ligne</span></div>

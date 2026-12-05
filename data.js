@@ -28,9 +28,15 @@ const PROFILE = {
   photo: "assets/photos/profil.jpg" /* profil.png (détouré) est essayé en premier */,
   photoAbout: "assets/photos/a-propos.jpg",
   about: [
-    "Je ne livre pas du code : je livre des résultats. Mon métier est de comprendre un problème d'entreprise, de le modéliser dans la donnée, puis de bâtir autour la solution complète : application web et mobile, base de données performante, paiements, automatisation et intelligence artificielle.",
-    "Côté bases de données, j'implémente et j'administre Oracle, SQL Server et MySQL, jusqu'à des serveurs d'entreprises multinationales du secteur pétrolier et des hydrocarbures, où la disponibilité, la sécurité et la performance ne se négocient pas.",
-    "Côté produits, je construis et j'exploite mes propres plateformes : ERP hors-ligne utilisé par plus de 200 sociétés, SaaS de boutiques utilisé par plus de 7 000 personnes, gestion de clinique, d'école, d'église, CRM WhatsApp avec agents IA. Chaque solution est testée, documentée et sécurisée dès la conception."
+    "Je comprends votre métier, je le modélise dans la donnée, puis je bâtis la solution complète.",
+    "Bases de données Oracle, SQL Server et MySQL, jusqu'à des serveurs de multinationales du pétrole et des hydrocarbures.",
+    "Mes propres plateformes en production : ERP hors-ligne, SaaS de boutiques, santé, école, église, CRM avec agents IA."
+  ],
+  pillars: [
+    { icon: "🗄️", title: "Données", text: "Oracle, SQL Server, MySQL : des serveurs de multinationales du pétrole aux bases de vos applications." },
+    { icon: "🖥️", title: "Applications", text: "Web et mobile, même hors connexion : ERP, SaaS, santé, école, église, pressing." },
+    { icon: "🧠", title: "IA & automatisation", text: "Agents métier, chatbots et assistants qui travaillent pour vous, 24 h/24." },
+    { icon: "🛡️", title: "Fiabilité", text: "Testé, documenté et sécurisé dès la conception, pas après coup." }
   ],
   values: ["Données fiables, performantes et sécurisées", "Du besoin métier à la mise en production", "IA et automatisation utiles, pas décoratives", "Solutions éprouvées par de vrais utilisateurs"],
   socials: [
@@ -43,9 +49,9 @@ const PROFILE = {
 
 const STATS = [
   { value: 12, suffix: "", label: "solutions livrées en production" },
-  { value: 200, suffix: "+", label: "sociétés clientes sur MegaPost" },
-  { value: 7000, suffix: "+", label: "utilisateurs de Hubmox" },
-  { value: 414, suffix: "", label: "tests automatisés sur le SaaS" }
+  { text: "Multinationales", label: "serveurs de bases de données du secteur pétrolier" },
+  { text: "Hors-ligne", label: "des applications qui résistent aux coupures" },
+  { text: "Mobile money", label: "Wave · Orange · MTN · Moov intégrés" }
 ];
 
 const SERVICES = [
@@ -63,7 +69,7 @@ const PROJECTS = [
     title: "MegaPost — ERP & Point de vente", mock: "megapost", url: "https://megaserveur.sivatech.net/",
     category: "web", featured: true,
     summary: "L'ERP qui continue de vendre quand internet s'arrête : caisse, stock, restaurant, comptabilité et 13 modules métier.",
-    metric: "+200", metricLabel: "sociétés clientes",
+    metric: "Multi-société", metricLabel: "13 modules, même hors connexion",
     context: "Commerçants, restaurateurs et entreprises perdaient des ventes à chaque coupure de réseau et jonglaient entre plusieurs outils sans vision claire de leur activité.",
     solution: "Application tout-en-un pour téléphone Android, web et poste caisse : caisse rapide, plan de salle, plats et menus, stock multi-magasins, promotions, fidélité, comptabilité en partie double, facture normalisée (FNE), RH et paie, immobilier. Tout fonctionne hors connexion et se synchronise sans doublon.",
     results: ["100 % utilisable hors connexion", "13 modules activables selon le métier", "Multi-société, multi-magasin, droits par employé", "Facturation normalisée FNE et comptabilité intégrée"],
@@ -85,7 +91,7 @@ const PROJECTS = [
     title: "Hubmox — Site de vente avec assistant IA 24 h/24", mock: "hubmox_real", short: "Hubmox", url: "https://hubmox.com",
     category: "web", featured: true,
     summary: "Boutique, restaurant, hôtel ou salon en ligne en 5 minutes, avec un assistant qui vend pendant que le commerçant dort.",
-    metric: "+7 000", metricLabel: "personnes l'utilisent",
+    metric: "24 h/24", metricLabel: "un assistant IA qui vend pour vous",
     context: "Les commerçants d'Afrique n'avaient ni développeur, ni graphiste, ni outil simple pour vendre en ligne et encaisser en mobile money, surtout hors des heures de travail.",
     solution: "SaaS multi-boutiques : site prêt en 5 minutes, +500 modèles de visuels, réservations sans doublon, paiement direct sur les comptes du commerçant (Wave, Orange, MTN, Moov), assistant vocal et écrit qui conseille, prend la commande et encaisse l'acompte, en trois langues. Liens de paiement contrôlés et données isolées par boutique.",
     results: ["Un site en ligne en moins de 5 minutes, sans code", "Assistant IA qui vend 24 h/24 en FR, EN et ES", "L'argent va directement chez le commerçant", "414 tests automatisés, sécurité renforcée (2FA)"],
@@ -162,10 +168,10 @@ const PROJECTS = [
     title: "LABUROTIC — Plateforme de formation & commerce digital", mock: "laburotic_real", short: "LABUROTIC", url: "https://laburotic.com",
     category: "archi",
     summary: "Ebooks, formations, logiciels, matériel et événements vendus par trois moteurs centraux au lieu de dupliquer le code.",
-    metric: "+10 000", metricLabel: "apprenants actifs",
+    metric: "3 moteurs", metricLabel: "produit · paiement · droits",
     context: "Chaque nouveau type de produit (ebook, formation, logiciel) obligeait à réécrire la logique de vente, de paiement et d'accès.",
     solution: "Monolithe modulaire avec trois moteurs (Product, Payment, Entitlement) qui vendent tous les types de produits : catalogue, paiement mobile, accès et licences automatiques, formations avec suivi de progression, templates CV, blog, application mobile. Architecture documentée par des ADR.",
-    results: ["Une seule logique pour tous les produits", "Accès et licences accordés automatiquement après paiement", "Extensible sans refonte, architecture documentée (ADR)", "4,9/5 de satisfaction moyenne"],
+    results: ["Une seule logique pour tous les produits", "Accès et licences accordés automatiquement après paiement", "Extensible sans refonte, architecture documentée (ADR)", "Ebooks, formations, logiciels et événements dans une seule plateforme"],
     tags: ["Laravel", "Vue", "Inertia", "LMS", "Paiement mobile"],
     shots: []
   },
@@ -197,7 +203,7 @@ const PROJECTS = [
 const SKILLS = [
   { group: "Bases de données (DBA)", items: ["Oracle (PL/SQL, APEX)", "SQL Server (T-SQL)", "MySQL / MariaDB", "Haute disponibilité & réplication", "Optimisation & indexation", "Sauvegarde, restauration, PRA", "Sécurité, droits & audit"] },
   { group: "IA • Data • Automatisation", items: ["Agents IA métier", "Chatbots & assistants virtuels", "Automatisation des tâches", "Modélisation, ETL & entrepôts de données", "Tableaux de bord décisionnels"] },
-  { group: "Applications métiers", items: ["PHP 8 / Laravel 13", "Vue 3 / Inertia / Livewire", "Flutter (iOS, Android, desktop)", "API REST", "Applications hors-ligne"] },
+  { group: "Applications métiers", items: ["Flutter (iOS, Android, desktop)", "React & React Native", "Vue.js / Inertia / Livewire", "PHP 8 / Laravel 13", "API REST", "Applications hors-ligne"] },
   { group: "Intégration & Produit", items: ["Paiement mobile (Wave, Orange, MTN, Moov, Paystack)", "WhatsApp, SMS, e-mail", "Multi-tenant & SaaS", "Cahiers des charges & ADR", "Déploiement & sécurité"] }
 ];
 
@@ -230,7 +236,7 @@ const WHY = [
   { icon: "🎯", title: "Un seul interlocuteur, de bout en bout", text: "Du besoin métier à la base de données, l'application, l'IA et la mise en production : vous n'avez pas à coordonner cinq prestataires." },
   { icon: "🛡️", title: "Une fiabilité éprouvée", text: "Serveurs de multinationales du pétrole, 414 tests automatisés, sauvegardes avec restauration testée : je construis pour que ça tienne." },
   { icon: "🌍", title: "Je connais votre terrain", text: "Mobile money (Wave, Orange, MTN, Moov), coupures de réseau, F CFA, français et anglais : mes solutions sont pensées pour la réalité africaine." },
-  { icon: "⚡", title: "Des produits qui tournent déjà", text: "+200 sociétés sur MegaPost, +7 000 utilisateurs sur Hubmox, +10 000 apprenants sur LABUROTIC : je livre des solutions utilisées, pas des maquettes." },
+  { icon: "⚡", title: "Des produits qui tournent déjà", text: "MegaPost, Hubmox, LABUROTIC, Clinama, GHCOM : je livre et j'exploite des solutions réellement utilisées, pas des maquettes." },
   { icon: "🧠", title: "Une IA qui travaille vraiment", text: "Des agents qui consultent vos données, créent une commande, envoient un lien de paiement, avec supervision humaine." },
   { icon: "📚", title: "Transparence et documentation", text: "Cahier des charges clair, décisions techniques écrites, guides utilisateur et exploitation : vous restez maître de votre solution." }
 ];
