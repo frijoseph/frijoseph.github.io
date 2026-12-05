@@ -7,7 +7,7 @@
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduce = false; /* animations toujours actives, y compris sur mobile */
   const page = document.body.dataset.page || "home";
   const NAV = [["index.html", "Accueil", "home"], ["a-propos.html", "À propos", "about"], ["projets.html", "Projets", "projects"], ["services.html", "Services", "services"], ["contact.html", "Contact", "contact"]];
 
@@ -127,6 +127,18 @@
       hero.style.setProperty("--px", x.toFixed(3)); hero.style.setProperty("--py", y.toFixed(3));
     }, { passive: true });
   }
+  /* ----- Ecrans tactiles : mise en avant de la carte centrale + halo qui suit le doigt ----- */
+  if (matchMedia("(hover: none)").matches) {
+    const liveIO = new IntersectionObserver((es) => es.forEach(e => e.target.classList.toggle("live", e.isIntersecting)), { rootMargin: "-38% 0px -38% 0px" });
+    const watchCards = () => $$(".cap-card,.service,.pillar,.way,.skill,.mode,.proof,.steps li").forEach(el => { if (!el.dataset.lv) { el.dataset.lv = "1"; liveIO.observe(el); } });
+    watchCards(); setTimeout(watchCards, 600); setTimeout(watchCards, 1800);
+    const glow = document.createElement("div"); glow.className = "cursor-glow touch"; document.body.appendChild(glow);
+    const mv = (e) => { const t = e.touches ? e.touches[0] : e; glow.style.opacity = 1; glow.style.transform = "translate(" + (t.clientX - 200) + "px, " + (t.clientY - 200) + "px)"; };
+    addEventListener("touchstart", mv, { passive: true });
+    addEventListener("touchmove", mv, { passive: true });
+    addEventListener("touchend", () => { glow.style.opacity = 0; }, { passive: true });
+  }
+
   document.addEventListener("pointerdown", (e) => {
     const b = e.target.closest(".btn"); if (!b || reduce) return;
     const r = b.getBoundingClientRect(), s = document.createElement("span");

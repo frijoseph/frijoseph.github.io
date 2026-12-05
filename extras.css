@@ -88,7 +88,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
   .container{width:min(1240px,92%)}
   .hero-left h3{font-size:1.2rem}
 }
-@media(prefers-reduced-motion:reduce){.badge-card,.chat-fab .ping{animation:none}html{scroll-behavior:auto}}
+
 @media(max-width:640px){
   .logos{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:28px;padding:20px 4% 40px;width:100%;scrollbar-width:none}
   .logos::-webkit-scrollbar{display:none}.logos span{font-size:1.1rem;white-space:nowrap}
@@ -131,7 +131,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 .stats strong.txt{font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.15;display:block}
 @media(max-width:1100px){.pillars{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.pillars{grid-template-columns:1fr}.about-title{font-size:2rem}}
-@media(prefers-reduced-motion:reduce){.shine,.pillar .pi{animation:none}}
+
 
 /* ===== Portrait : cadre en arche (derrière le nom) + personne devant ===== */
 .portrait{height:min(78vh,760px);z-index:auto}

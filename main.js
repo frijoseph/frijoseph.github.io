@@ -74,8 +74,7 @@ function portraitLoad() {
   next();
   /* La porte s'ouvre, puis on la retire pour libérer le clic */
   const stage = box.querySelector(".stage");
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) stage.classList.add("opened");
-  else setTimeout(() => stage.classList.add("opened"), 3300);
+  setTimeout(() => stage.classList.add("opened"), 3300);
   /* Toutes les 9 s, une impulsion invite à cliquer */
   setInterval(() => { box.classList.add("ping"); setTimeout(() => box.classList.remove("ping"), 1600); }, 9000);
 }
@@ -382,7 +381,6 @@ window.fxRefresh && window.fxRefresh(document);
 (function typer() {
   const el = document.getElementById("rot"); if (!el) return;
   const T = PROFILE.titles; let i = 0, n = T[0].length, del = false;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   (function tick() {
     const w = T[i]; el.textContent = w.slice(0, n);
     if (!del && n === w.length) { del = true; return setTimeout(tick, 1800); }

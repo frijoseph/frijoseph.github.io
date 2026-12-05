@@ -129,7 +129,7 @@
   .mk-row.four{grid-template-columns:repeat(2,1fr)}.mk-split{grid-template-columns:1fr 1fr}.mk-side2{display:none}
   .phones .mk-phone{width:30%}.phones .mk-phone:nth-child(n+4){display:none}.phones.two .mk-phone:nth-child(3){display:none}.phones.two .mk-phone{width:40%}
 }
-@media(prefers-reduced-motion:reduce){.mk-float{animation:none}}
+
 
 /* ===== Ajustements v3 (retours captures) ===== */
 .panel{aspect-ratio:16/10.4}
