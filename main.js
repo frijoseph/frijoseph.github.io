@@ -198,7 +198,7 @@ const links = [...document.querySelectorAll(".pill a")];
 const spy = new IntersectionObserver((es) => es.forEach(e => {
   if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id || (e.target.id === "hero" && a.getAttribute("href") === "#top")));
 }), { rootMargin: "-45% 0px -50% 0px" });
-["hero", "projets", "services", "temoignages", "contact"].forEach(id => { const el = document.getElementById(id); if (el) spy.observe(el); });
+["hero", "projets", "services", "methode", "collaborer", "contact"].forEach(id => { const el = document.getElementById(id); if (el) spy.observe(el); });
 
 /* ---------- Titre qui défile (machine à écrire) ---------- */
 (function typer() {

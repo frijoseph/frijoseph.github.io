@@ -137,6 +137,25 @@ const MOCKS = {
     ${chip("🤖", "Coach IA personnalisé", "f1")}${chip("📴", "Offline-first · synchro auto", "f2")}${chip("📱", "iOS & Android", "f3")}
   </div>`,
 
+  /* ───────── PressingPro : gestion de pressing ───────── */
+  pressing: () => `<div class="mk-stack" style="--mk:#0891b2">
+    ${win("pressingpro / commandes", `<div class="mk-flex">
+      ${side(["Tableau de bord", "Caisse", "Commandes", "Production", "Livraisons", "Clients", "Fidélité", "Stock", "Sous-traitance", "Facturation", "Rapports"], 2, "🧺 PressingPro")}
+      <div class="mk-main">
+        <div class="mk-title"><h4>Commandes du jour</h4><u>+ Nouvelle commande</u></div>
+        <div class="mk-row four">${kpi("💰", "CA du jour", "284 500 F", "▲ 12 %", "g", "#dcfce7")}${kpi("🧺", "En cours", "23", "commandes", "b", "#cffafe")}${kpi("✅", "Prêtes", "9", "à livrer", "g", "#dcfce7")}${kpi("🚚", "Livraisons", "6", "aujourd'hui", "", "#fef3c7")}</div>
+        <div class="mk-table"><div class="th"><span>Client</span><span>Articles</span><span>Statut</span><span>Qté</span><span>Montant</span></div>
+          <div><span>Aïcha K.</span><span>Costumes, robes</span><i class="wait">Repassage</i><span>5</span><b>18 500 F</b></div>
+          <div><span>Hôtel Ivoire</span><span>Draps, nappes</span><i>Prêt</i><span>42</span><b>63 000 F</b></div>
+          <div><span>M. Touré</span><span>Boubous</span><i class="wait">Lavage</i><span>3</span><b>9 000 F</b></div>
+          <div><span>Salon Royal</span><span>Serviettes</span><i>Livré</i><span>30</span><b>24 000 F</b></div></div>
+      </div></div>`, "w-main")}
+    ${phone(`<div class="mk-head">Suivi · #1042 <small>PressingPro</small></div>
+      <div class="mk-li"><span>✓ Reçue</span><b class="ok">Lun 09:10</b></div><div class="mk-li"><span>✓ Lavage</span><b class="ok">Lun 14:00</b></div><div class="mk-li"><span>● Repassage</span><b class="wait">En cours</b></div><div class="mk-li"><span>○ Prête</span><b>Mar 10:00</b></div>
+      <div class="mk-total"><span>Total</span><b>18 500 FCFA</b></div><div class="mk-btn">Payer par Wave</div>`, "p-side")}
+    ${chip("📴", "Hors-ligne + synchronisation", "f1")}${chip("🏬", "Multi-boutiques & transferts", "f2")}${chip("🎁", "Fidélité & portail client", "f3")}
+  </div>`,
+
   /* ───────── Vraies captures (sites en ligne) ───────── */
   hubmox_real: () => `<div class="mk-stack">
     ${win("hubmox.com", `<img class="mk-real" src="assets/shots/hubmox-pc.png" alt="Hubmox — site en ligne">`, "w-main real")}

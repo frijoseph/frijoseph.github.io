@@ -42,7 +42,7 @@ const PROFILE = {
 };
 
 const STATS = [
-  { value: 10, suffix: "", label: "solutions livrées en production" },
+  { value: 12, suffix: "", label: "solutions livrées en production" },
   { value: 200, suffix: "+", label: "sociétés clientes sur MegaPost" },
   { value: 7000, suffix: "+", label: "utilisateurs de Hubmox" },
   { value: 414, suffix: "", label: "tests automatisés sur le SaaS" }
@@ -68,6 +68,17 @@ const PROJECTS = [
     solution: "Application tout-en-un pour téléphone Android, web et poste caisse : caisse rapide, plan de salle, plats et menus, stock multi-magasins, promotions, fidélité, comptabilité en partie double, facture normalisée (FNE), RH et paie, immobilier. Tout fonctionne hors connexion et se synchronise sans doublon.",
     results: ["100 % utilisable hors connexion", "13 modules activables selon le métier", "Multi-société, multi-magasin, droits par employé", "Facturation normalisée FNE et comptabilité intégrée"],
     tags: ["Laravel 13", "PHP 8.3", "MySQL", "Flutter", "Sync hors-ligne"],
+    shots: []
+  },
+  {
+    title: "PressingPro — Gestion de pressing multi-boutiques", mock: "pressing", short: "PressingPro",
+    category: "web",
+    summary: "De la réception du vêtement à la livraison : caisse, production, stock, fidélité et suivi client, même hors connexion.",
+    metric: "Multi-boutiques", metricLabel: "caisse · production · livraison",
+    context: "Les pressings gèrent leurs commandes sur des cahiers : vêtements égarés, retards, litiges sur les prix, aucune vue sur la production ni sur le chiffre d'affaires de chaque boutique.",
+    solution: "Application Flutter pour poste Windows adossée à une API Laravel : prise de commande avec photos et historique, caisse et paiements, production par étapes, livraisons, stock et transferts entre boutiques, sous-traitance, fidélité, factures, devises, pointage du personnel, portail client, export comptable et sauvegardes, avec synchronisation hors-ligne.",
+    results: ["Chaque commande suivie de la réception à la livraison, photos à l'appui", "Plusieurs boutiques, transferts de stock et rôles par utilisateur", "Fidélité, portail client et notifications", "Fonctionne hors connexion, synchronisation automatique"],
+    tags: ["Flutter", "Laravel API", "Sync hors-ligne", "Multi-boutiques", "Windows"],
     shots: []
   },
   {
@@ -214,6 +225,36 @@ const TESTIMONIALS = [
 ];
 
 /* Pages de présentation hébergées sur GitHub Pages pour les projets sans site public */
+/* ---------- Contenu de conversion (sections ajoutées par extras.js) ---------- */
+const WHY = [
+  { icon: "🎯", title: "Un seul interlocuteur, de bout en bout", text: "Du besoin métier à la base de données, l'application, l'IA et la mise en production : vous n'avez pas à coordonner cinq prestataires." },
+  { icon: "🛡️", title: "Une fiabilité éprouvée", text: "Serveurs de multinationales du pétrole, 414 tests automatisés, sauvegardes avec restauration testée : je construis pour que ça tienne." },
+  { icon: "🌍", title: "Je connais votre terrain", text: "Mobile money (Wave, Orange, MTN, Moov), coupures de réseau, F CFA, français et anglais : mes solutions sont pensées pour la réalité africaine." },
+  { icon: "⚡", title: "Des produits qui tournent déjà", text: "+200 sociétés sur MegaPost, +7 000 utilisateurs sur Hubmox, +10 000 apprenants sur LABUROTIC : je livre des solutions utilisées, pas des maquettes." },
+  { icon: "🧠", title: "Une IA qui travaille vraiment", text: "Des agents qui consultent vos données, créent une commande, envoient un lien de paiement, avec supervision humaine." },
+  { icon: "📚", title: "Transparence et documentation", text: "Cahier des charges clair, décisions techniques écrites, guides utilisateur et exploitation : vous restez maître de votre solution." }
+];
+const PROCESS = [
+  { n: "01", title: "Écoute & cadrage", text: "Un premier échange sans engagement pour comprendre votre métier, vos contraintes et le résultat attendu." },
+  { n: "02", title: "Architecture & prototype", text: "Modèle de données, choix techniques et maquettes validées avant d'écrire la moindre ligne coûteuse." },
+  { n: "03", title: "Développement itératif", text: "Livraisons régulières que vous testez, avec tests automatisés et sécurité dès la conception." },
+  { n: "04", title: "Production & accompagnement", text: "Déploiement, formation de vos équipes, sauvegardes, supervision et évolutions dans la durée." }
+];
+const WAYS = [
+  { icon: "🚀", title: "J'ai un projet", text: "Application métier, SaaS, ERP, site de vente, agents IA : décrivez-moi votre besoin et recevez une proposition claire.", cta: "Parler de mon projet", subject: "Projet : j'ai un besoin à vous soumettre" },
+  { icon: "🤝", title: "Collaborons", text: "Mission d'expert bases de données, renfort technique, audit de performance ou de sécurité, co-construction d'un produit.", cta: "Proposer une collaboration", subject: "Collaboration : proposition de mission" },
+  { icon: "💼", title: "Business & partenariat", text: "Distribuer, intégrer ou co-développer mes solutions (MegaPost, Hubmox, Cilaris, Clinama...) : construisons un modèle gagnant-gagnant.", cta: "Discuter d'un partenariat", subject: "Partenariat : opportunité business" }
+];
+const CHAT = {
+  hello: "Bonjour 👋 Je suis Joseph, intégrateur de solutions digitales. Que puis-je faire pour vous ?",
+  topics: [
+    { q: "Je cherche un expert bases de données", a: "J'implémente et j'administre Oracle, SQL Server et MySQL, y compris pour des multinationales du pétrole : haute disponibilité, sauvegardes testées, optimisation et sécurité. Écrivez-moi votre contexte.", subject: "Expertise bases de données" },
+    { q: "J'ai un projet d'application", a: "Applications métiers web et mobiles, SaaS, ERP, sites de vente avec assistant IA : je m'occupe du besoin à la mise en production. Décrivez-moi votre idée en quelques lignes.", subject: "Projet d'application" },
+    { q: "Je veux des agents IA / un chatbot", a: "Je conçois des agents métier branchés sur vos données : support client, ventes, finance, assistants virtuels. Ils exécutent des tâches, avec supervision humaine.", subject: "Agents IA et automatisation" },
+    { q: "Collaboration ou partenariat", a: "Avec plaisir : missions d'expert, renfort technique, co-développement ou distribution de mes solutions. Parlons de ce qui pourrait fonctionner pour nous deux.", subject: "Collaboration / partenariat" }
+  ]
+};
+
 const PAGES_BASE = "https://frijoseph.github.io/";
 PROJECTS.forEach((p) => {
   p.slug = (p.short || p.title.split(" — ")[0]).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
