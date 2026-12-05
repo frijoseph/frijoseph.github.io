@@ -278,10 +278,10 @@ function renderHome() {
 }
 function renderAbout() {
   $("#app").innerHTML = `
-    ${pageHero("À propos", `Je ne livre pas du code.<br><span class="shine">Je livre des résultats.</span>`, "Développeur, intégrateur de solutions digitales et DBA : voici qui je suis et ce que je fais pour vous.")}
+    ${pageHero("À propos", `Je ne livre pas du code.<br><span class="shine">Je livre des résultats.</span>`, "Développeur, intégrateur de solutions digitales, DBA et spécialiste IA : voici qui je suis et ce que je fais pour vous.")}
     <section id="profil" class="container profil">
       <div class="profil-photo rv">${photo(PROFILE.photoAbout, "Photo de Joseph au travail", "tall")}
-        <div class="badge-card"><b>${esc(PROFILE.name)}</b><span>${esc(PROFILE.role.split("·")[0].trim())}</span><em>● ${esc(PROFILE.available)}</em></div></div>
+        <div class="badge-card"><b>${esc(PROFILE.name)}</b><span>Développeur · Intégrateur digital · DBA · IA</span><em>● ${esc(PROFILE.available)}</em></div></div>
       <div class="profil-text rv">
         <p class="label mono">Qui suis-je</p>
         <h2>${esc(PROFILE.about[0])}</h2>

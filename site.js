@@ -39,7 +39,7 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") toggleMenu(false); });
 
   const foot = $("#foot");
-  if (foot) foot.innerHTML = `<div class="foot-in"><div class="foot-brand"><img src="assets/logo-256.png" alt=""><div><b>${PROFILE.name}</b><span>Intégrateur de solutions digitales · DBA Oracle · Data • IA</span></div></div>
+  if (foot) foot.innerHTML = `<div class="foot-in"><div class="foot-brand"><img src="assets/logo-256.png" alt=""><div><b>${PROFILE.name}</b><span>Développeur · Intégrateur de solutions digitales · DBA Oracle · Data • IA</span></div></div>
     <nav class="foot-nav">${NAV.map(n => `<a href="${n[0]}">${n[1]}</a>`).join("")}</nav>
     ${window.socialsHTML("fs")}
     <p class="foot-note mono">${PROFILE.location} · ${PROFILE.phone} · ${PROFILE.email}</p>

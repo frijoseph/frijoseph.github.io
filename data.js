@@ -18,8 +18,8 @@
 const PROFILE = {
   name: "Joseph Fri",
   initials: "JF",
-  role: "Intégrateur de solutions digitales · Expert Data & IA",
-  titles: ["Développeur · Intégrateur de solutions digitales", "DBA Oracle · SQL Server · MySQL", "Création d'agents IA & automatisation", "Formation · Freelance · Projets clé en main"],
+  role: "Développeur · Intégrateur de solutions digitales · DBA · IA",
+  titles: ["Développeur · Intégrateur de solutions digitales · IA", "DBA Oracle · SQL Server · MySQL · IA", "Création d'agents IA & automatisation", "Formation · Freelance · Projets clé en main"],
   headline: "Je conçois les systèmes qui font tourner votre entreprise : données fiables, applications métiers, IA qui travaille pour vous.",
   intro: "Expert bases de données (Oracle, SQL Server, MySQL), architecte d'applications métiers et concepteur d'agents IA : j'ai livré des solutions en production pour le commerce, la santé, l'éducation, les communautés et le secteur pétrolier.",
   location: "Sur place à Abidjan ou 100 % en remote",
@@ -256,7 +256,7 @@ const WAYS = [
   { icon: "💼", title: "Business & partenariat", text: "Distribuer, intégrer ou co-développer mes solutions (MegaPost, Hubmox, Cilaris, Clinama...) : construisons un modèle gagnant-gagnant.", cta: "Discuter d'un partenariat", subject: "Partenariat : opportunité business" }
 ];
 const CHAT = {
-  hello: "Bonjour 👋 Je suis Joseph, intégrateur de solutions digitales. Que puis-je faire pour vous ?",
+  hello: "Bonjour 👋 Je suis Joseph, développeur, intégrateur de solutions digitales, DBA et spécialiste IA. Que puis-je faire pour vous ?",
   topics: [
     { q: "Je cherche un expert bases de données", a: "J'implémente et j'administre Oracle, SQL Server et MySQL, y compris pour des multinationales du pétrole : haute disponibilité, sauvegardes testées, optimisation et sécurité. Écrivez-moi votre contexte.", subject: "Expertise bases de données" },
     { q: "J'ai un projet d'application", a: "Applications métiers web et mobiles, SaaS, ERP, sites de vente avec assistant IA : je m'occupe du besoin à la mise en production. Décrivez-moi votre idée en quelques lignes.", subject: "Projet d'application" },
