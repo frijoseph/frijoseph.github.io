@@ -136,6 +136,7 @@ $("#skills").innerHTML = SKILLS.map(s => `<div class="skill rv"><h3 class="mono"
 $("#timeline").innerHTML = TIMELINE.map(t => `<li class="rv"><span class="when mono">${esc(t.period)}</span><h3>${esc(t.role)} <span class="org">· ${esc(t.org)}</span></h3><p>${esc(t.text)}</p></li>`).join("");
 
 /* ---------- Galerie, témoignages ---------- */
+$("#photos").classList.toggle("few", PHOTOS.length <= 3);
 $("#photos").innerHTML = PHOTOS.map((p, i) => `<figure class="ph ph${i + 1} rv">${photo(p.src, p.caption)}<figcaption>${esc(p.caption)}</figcaption></figure>`).join("");
 $("#testi").innerHTML = TESTIMONIALS.map(t => `<blockquote class="quote rv"><p>« ${esc(t.quote)} »</p><footer>${photo(t.photo, "Photo", "avatar")}<div><b>${esc(t.name)}</b><span>${esc(t.role)}</span></div></footer></blockquote>`).join("");
 

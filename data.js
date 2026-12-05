@@ -215,12 +215,9 @@ const TIMELINE = [
 
 /* Galerie : photos de toi, d'événements, de ton équipe, de clients... */
 const PHOTOS = [
-  { src: "assets/photos/galerie-1.jpg", caption: "Sur le terrain avec un client" },
-  { src: "assets/photos/galerie-2.jpg", caption: "Installation d'un poste caisse" },
-  { src: "assets/photos/galerie-3.jpg", caption: "Formation des équipes" },
-  { src: "assets/photos/galerie-4.jpg", caption: "Séance de travail" },
-  { src: "assets/photos/galerie-5.jpg", caption: "Événement / conférence" },
-  { src: "assets/photos/galerie-6.jpg", caption: "Équipe" }
+  { src: "assets/photos/galerie-1.jpg", caption: "Rendez-vous professionnels" },
+  { src: "assets/photos/a-propos.jpg", caption: "Concentré sur vos projets" },
+  { src: "assets/photos/galerie-2.jpg", caption: "Joseph Fri, intégrateur de solutions digitales" }
 ];
 
 /* Témoignages : remplace par de vrais retours clients */
