@@ -63,28 +63,18 @@
   addEventListener("scroll", () => { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
-  /* ----- Rideau de transition entre pages ----- */
-  const curtain = document.createElement("div");
-  curtain.className = "curtain"; curtain.innerHTML = `<img src="assets/logo-256.png" alt="">`;
-  document.body.appendChild(curtain);
-  if (sessionStorage.getItem("curtain") && !reduce) {
-    sessionStorage.removeItem("curtain");
-    curtain.classList.add("cover");
-    requestAnimationFrame(() => requestAnimationFrame(() => { curtain.classList.add("reveal"); curtain.classList.remove("cover"); }));
-    setTimeout(() => curtain.classList.remove("reveal"), 1100);
-  }
+  /* ----- Transition entre pages : fondu discret ----- */
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a[href]");
     if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank") return;
     const u = new URL(a.href, location.href);
-    if (u.origin !== location.origin || !/\.html$|\/$/.test(u.pathname) || u.pathname === location.pathname && u.hash) return;
+    if (u.origin !== location.origin || !/\.html$|\/$/.test(u.pathname) || (u.pathname === location.pathname && u.hash)) return;
     if (reduce) return;
     e.preventDefault();
-    sessionStorage.setItem("curtain", "1");
-    curtain.classList.add("go");
-    setTimeout(() => { location.href = a.href; }, 520);
+    document.body.classList.add("leaving");
+    setTimeout(() => { location.href = a.href; }, 180);
   });
-  addEventListener("pageshow", (e) => { if (e.persisted) curtain.classList.remove("go"); });
+  addEventListener("pageshow", (e) => { if (e.persisted) document.body.classList.remove("leaving"); });
 
   /* ----- Titres animés mot par mot ----- */
   const splitWords = (el) => {
