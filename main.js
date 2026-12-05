@@ -144,7 +144,7 @@ $("#contact").innerHTML = `
   <h2>Un système à fiabiliser,<br>une idée à <em>concrétiser</em> ?</h2>
   <p class="sub">${esc(PROFILE.available)} : audit de bases de données, application métier, agents IA. Réponse sous 24 h.</p>
   <a class="btn primary big" href="mailto:${esc(PROFILE.email)}">${esc(PROFILE.email)} ↗</a>
-  <div class="links mono">${PROFILE.socials.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}</div>`;
+  <div class="links mono">${PROFILE.socials.filter(s => s.url && s.url !== "#").map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}</div>`;
 $("#foot").innerHTML = `© ${new Date().getFullYear()} ${esc(PROFILE.name)} — Fait main en HTML/CSS/JS.`;
 
 /* ---------- Zoom plein écran ---------- */
