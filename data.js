@@ -32,8 +32,8 @@ const PROFILE = {
   photoAbout: "assets/photos/a-propos.jpg",
   about: [
     "Un expert qui comprend votre besoin avant de parler technique.",
-    "Je suis Joseph Fri, développeur et intégrateur de solutions digitales. Mon terrain : les bases de données Oracle, SQL Server et MySQL, jusque sur des serveurs de multinationales du pétrole et des hydrocarbures, et les applications que je conçois et exploite moi-même : ERP hors-ligne, SaaS de boutiques, santé, école, église, CRM.",
-    "J'y ajoute l'intelligence artificielle (agents métier, chatbots, assistants virtuels), l'automatisation des tâches répétitives et la formation de vos équipes, pour que la solution vive bien après ma livraison. Mission, freelance ou projet clé en main, sur place à Abidjan ou 100 % à distance : on commence par votre besoin."
+    "Je suis Joseph Fri, développeur, intégrateur de solutions digitales, DBA et spécialiste de l'intelligence artificielle (IA). Mon terrain : les bases de données Oracle, SQL Server et MySQL, jusque sur des serveurs de multinationales du pétrole et des hydrocarbures, et les applications que je conçois et exploite moi-même : ERP hors-ligne, SaaS de boutiques, santé, école, église, CRM avec agents IA.",
+    "L'IA est au cœur de ce que je livre : agents métier, chatbots, assistants virtuels et automatisation intelligente des tâches répétitives. J'y ajoute la formation de vos équipes à l'IA et à l'outil, pour que la solution vive bien après ma livraison. Mission, freelance ou projet clé en main, sur place à Abidjan ou 100 % à distance : on commence par votre besoin."
   ],
   pillars: [
     { icon: "🗄️", title: "Données", text: "Oracle, SQL Server, MySQL : des serveurs de multinationales du pétrole aux bases de vos applications." },
