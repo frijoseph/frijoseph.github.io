@@ -84,40 +84,8 @@
     });
   }
 
-  /* ----- Chat flottant ----- */
-  const chat = document.createElement("div");
-  chat.className = "chat";
-  chat.innerHTML = `
-    <div class="chat-panel" role="dialog" aria-label="Discuter avec Joseph" aria-hidden="true">
-      <div class="chat-head"><span class="av">JF</span><div><b>${PROFILE.name}</b><small>● En ligne · réponse sous 24 h</small></div><button class="chat-x" aria-label="Fermer">×</button></div>
-      <div class="chat-body" id="chat-body"><div class="bub in">${esc(CHAT.hello)}</div></div>
-      <div class="chat-quick" id="chat-quick">${CHAT.topics.map((t, i) => `<button data-i="${i}">${esc(t.q)}</button>`).join("")}</div>
-      <form class="chat-form" id="chat-form"><input id="chat-input" placeholder="Écrivez votre message…" autocomplete="off"><button aria-label="Envoyer">➤</button></form>
-    </div>
-    <div class="chat-nudge" id="chat-nudge">👋 Un projet en tête ? Parlons-en.</div>
-    <button class="chat-fab" aria-label="Discuter avec Joseph"><span class="ping"></span><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><circle cx="9" cy="12" r=".6" fill="#fff"/><circle cx="13" cy="12" r=".6" fill="#fff"/><circle cx="17" cy="12" r=".6" fill="#fff"/></svg></button>`;
-  document.body.appendChild(chat);
-  const panel = $(".chat-panel", chat), body = $("#chat-body");
-  const setChat = (open) => { chat.classList.toggle("open", open); panel.setAttribute("aria-hidden", !open); $("#chat-nudge").remove(); if (open) $("#chat-input").focus({ preventScroll: true }); };
-  $(".chat-fab", chat).addEventListener("click", () => setChat(!chat.classList.contains("open")));
-  $(".chat-x", chat).addEventListener("click", () => setChat(false));
-  const say = (cls, html) => { body.insertAdjacentHTML("beforeend", `<div class="bub ${cls}">${html}</div>`); body.scrollTop = body.scrollHeight; };
-  $("#chat-quick").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    const t = CHAT.topics[+b.dataset.i];
-    say("out", esc(t.q));
-    setTimeout(() => say("in", `${esc(t.a)}<br><a class="btn primary sm" href="${mail(t.subject)}">Écrire à Joseph ↗</a>`), 450);
-  });
-  $("#chat-form").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const v = $("#chat-input").value.trim(); if (!v) return;
-    say("out", esc(v));
-    setTimeout(() => say("in", `Merci ! Cliquez pour m'envoyer votre message par e-mail, je vous réponds rapidement.<br><a class="btn primary sm" href="${mail("Message depuis le portfolio", v)}">Envoyer par e-mail ↗</a>`), 450);
-    $("#chat-input").value = "";
-  });
-  setTimeout(() => $("#chat-nudge")?.classList.add("show"), 7000);
-  setTimeout(() => $("#chat-nudge")?.classList.remove("show"), 16000);
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { setChat(false); toggleMenu(false); } });
+  /* Le chat est dans chat.js */
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") toggleMenu(false); });
 
   /* ----- Apparition des éléments ajoutés ----- */
   $$(".rv").forEach(el => { if (!el.classList.contains("show") && typeof reveal !== "undefined") reveal.observe(el); });
