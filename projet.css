@@ -1,0 +1,12 @@
+.pj{max-width:1180px;margin:0 auto;padding:130px 24px 80px}
+.pj .cat{color:var(--orange);text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
+.pj h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.03em;margin:10px 0 14px;max-width:900px}
+.pj .lead{color:var(--muted);font-size:1.15rem;max-width:760px}
+.pj .panel{margin:44px auto;width:min(100%,calc(78vh*1.667))}
+.pj-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.pj h2{font-size:1.2rem;margin:26px 0 10px}.pj p{color:var(--text)}
+.pj .metric{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:6px 0 18px;border-bottom:1px solid var(--line)}
+.pj .metric b{font-family:'Anton',sans-serif;font-weight:400;font-size:2.4rem;color:var(--orange)}.pj .metric span{color:var(--muted)}
+.pj .row{margin-top:20px}
+.pj-cta{margin-top:80px;text-align:center}.pj-cta h2{font-size:1.8rem;margin-bottom:20px}
+@media(max-width:860px){.pj-grid{grid-template-columns:1fr;gap:10px}}
