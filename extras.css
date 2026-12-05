@@ -132,3 +132,16 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 @media(max-width:1100px){.pillars{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.pillars{grid-template-columns:1fr}.about-title{font-size:2rem}}
 @media(prefers-reduced-motion:reduce){.shine,.pillar .pi{animation:none}}
+
+/* ===== Portrait : cadre en arche (derrière le nom) + personne devant ===== */
+.portrait{height:min(78vh,760px);z-index:auto}
+.portrait::before{
+  content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);
+  height:100%;aspect-ratio:4/5;z-index:0;
+  border-radius:999px 999px 30px 30px;border:7px solid var(--orange);
+  background:radial-gradient(120% 90% at 50% 18%,#6a2a12 0%,#2a120a 55%,#120a07 100%);
+  box-shadow:0 0 0 12px rgba(255,90,31,.16),0 0 0 13px rgba(255,138,61,.35),0 40px 90px -20px rgba(255,90,31,.55),inset 0 0 0 2px rgba(255,255,255,.12);
+}
+.portrait img{position:relative;z-index:3;height:calc(100% - 14px);margin-bottom:7px;width:auto;aspect-ratio:4/5;max-width:100%;object-fit:cover;object-position:50% 100%;border-radius:0 0 24px 24px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.portrait .empty-box{position:relative;z-index:3}
+@media(max-width:900px){.portrait{height:46vh;margin-bottom:33vh}.portrait::before{border-width:5px;box-shadow:0 0 0 8px rgba(255,90,31,.16),0 30px 60px -20px rgba(255,90,31,.5)}}
