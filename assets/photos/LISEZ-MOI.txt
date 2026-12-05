@@ -1,9 +1,0 @@
-Depose ici tes photos (jpg, png ou webp) avec EXACTEMENT ces noms :
-
-  profil.jpg      portrait (format vertical 4:5 ideal) -> page d'accueil
-  a-propos.jpg    toi au travail (format paysage 4:3)   -> section A propos
-  galerie-1.jpg ... galerie-6.jpg                        -> section Galerie
-  client-1.jpg ... client-3.jpg  (carre)                 -> temoignages (facultatif)
-
-Les legendes se changent dans data.js (liste PHOTOS).
-Conseil : photos de moins de 500 Ko chacune (utilise squoosh.app pour les alleger).
