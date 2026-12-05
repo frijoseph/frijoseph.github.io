@@ -149,3 +149,10 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-6px);transi
 }
 @media(max-width:600px){.caps,.modes{grid-template-columns:1fr}.proofs{columns:1}.ph-title{font-size:2.3rem}}
 @media(prefers-reduced-motion:reduce){.door,.beam,.orbit,.o b,.cap-card .ci,.split .shine .w>span{animation:none}.door-hint{opacity:1;animation:none}.split .w>span{transform:none;opacity:1}}
+
+/* Bloc À propos : 4 cartes dont IA mise en avant */
+.trio{grid-template-columns:repeat(2,1fr)}
+.trio .ia{border-color:rgba(255,138,61,.6);background:linear-gradient(135deg,rgba(255,90,31,.18),var(--card));position:relative;overflow:hidden}
+.trio .ia::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,61,.5),transparent 70%);animation:bob 4s ease-in-out infinite}
+.trio .ia b{color:#ffd9bf}
+@media(max-width:600px){.trio{grid-template-columns:1fr}}

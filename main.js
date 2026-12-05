@@ -290,7 +290,8 @@ function renderAbout() {
         <div class="trio">
           <div><b>🗄️ Données</b><span>Oracle · SQL Server · MySQL</span></div>
           <div><b>🖥️ Applications</b><span>Web · mobile · hors-ligne</span></div>
-          <div><b>🧠 IA & automatisation</b><span>Agents · chatbots · formation</span></div>
+          <div class="ia"><b>🤖 IA</b><span>Agents · chatbots · assistants</span></div>
+          <div><b>⚙️ Automatisation</b><span>Processus · formation</span></div>
         </div>
         <div class="cta"><a class="btn primary" href="contact.html">Travaillons ensemble ↗</a><a class="btn ghost" href="projets.html">Voir mes réalisations</a></div>
       </div>
