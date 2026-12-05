@@ -165,3 +165,10 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-6px);transi
   .hero-left{bottom:68px}
   .hero-social{bottom:12px}
 }
+
+/* Chat : carte de contact */
+.ccard{display:flex;flex-direction:column;gap:6px;margin:10px 0 12px}
+.ccard>a{display:flex;align-items:center;gap:10px;background:#1d130d;border:1px solid var(--line);border-radius:12px;padding:9px 12px;color:#fff!important;text-decoration:none!important;font-weight:600;font-size:.84rem;transition:.2s}
+.ccard>a:hover{border-color:var(--orange);transform:translateX(3px)}
+.ccard>a span{font-size:1rem}
+.ccard .socials{margin-top:4px;gap:8px}.ccard .soc{width:36px;height:36px;border-radius:11px}.ccard .soc svg{width:16px;height:16px}

@@ -123,7 +123,18 @@
       const cards = (k.cards || []).map(card).join("");
       return bot(`${k.a()}${cards ? `<div class="pcards">${cards}</div>` : ""}${k.extra || ""}`, k.f, 600 + Math.min(900, k.a().length * 3));
     }
-    return bot("Je n'ai pas tout compris 🙂 Je peux vous parler de mes <b>projets</b>, des <b>bases de données</b>, des <b>agents IA</b>, des <b>délais et du budget</b>, ou transmettre votre demande à Joseph.", ["Vos projets", "Bases de données", "Agents IA", LEAD]);
+    return bot(`Je n'ai pas bien compris votre question 🙂 Le plus simple : <b>contactez directement Joseph</b>, il vous répond sous 24 h.${contactCard()}Ou choisissez un sujet :`, ["Vos projets", "Bases de données", "Agents IA", LEAD]);
+  }
+
+  /* Carte de contact : e-mail, téléphone, WhatsApp et réseaux */
+  function contactCard() {
+    const tel = PROFILE.phone.replace(/\s/g, "");
+    return `<div class="ccard">
+      <a href="mailto:${esc(PROFILE.email)}"><span>✉️</span>${esc(PROFILE.email)}</a>
+      <a href="tel:${esc(tel)}"><span>📞</span>${esc(PROFILE.phone)}</a>
+      <a href="${esc(PROFILE.whatsapp)}" target="_blank" rel="noopener"><span>💬</span>WhatsApp</a>
+      ${window.socialsHTML ? window.socialsHTML("cc") : ""}
+    </div>`;
   }
 
   function send(text) {
