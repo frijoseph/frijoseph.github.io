@@ -19,18 +19,21 @@ const PROFILE = {
   name: "Joseph Fri",
   initials: "JF",
   role: "Intégrateur de solutions digitales · Expert Data & IA",
-  titles: ["Intégrateur de solutions digitales", "Expert bases de données · Oracle, SQL Server, MySQL", "Architecte d'applications métiers", "Data • IA • Automatisation"],
+  titles: ["Développeur · Intégrateur de solutions digitales", "DBA Oracle · SQL Server · MySQL", "Création d'agents IA & automatisation", "Formation · Freelance · Projets clé en main"],
   headline: "Je conçois les systèmes qui font tourner votre entreprise : données fiables, applications métiers, IA qui travaille pour vous.",
   intro: "Expert bases de données (Oracle, SQL Server, MySQL), architecte d'applications métiers et concepteur d'agents IA : j'ai livré des solutions en production pour le commerce, la santé, l'éducation, les communautés et le secteur pétrolier.",
-  location: "Abidjan, Côte d'Ivoire",
+  location: "Sur place à Abidjan ou 100 % en remote",
+  base: "Abidjan, Côte d'Ivoire",
+  phone: "+225 07 57 96 13 51",
+  whatsapp: "https://wa.me/2250757961351",
   email: "mfri@hubmox.com",
-  available: "Disponible pour de nouvelles missions",
+  available: "Disponible : missions, freelance & projets",
   photo: "assets/photos/profil.jpg" /* profil.png (détouré) est essayé en premier */,
   photoAbout: "assets/photos/a-propos.jpg",
   about: [
-    "Je comprends votre métier, je le modélise dans la donnée, puis je bâtis la solution complète.",
-    "Bases de données Oracle, SQL Server et MySQL, jusqu'à des serveurs de multinationales du pétrole et des hydrocarbures.",
-    "Mes propres plateformes en production : ERP hors-ligne, SaaS de boutiques, santé, école, église, CRM avec agents IA."
+    "Un expert qui comprend votre besoin avant de parler technique.",
+    "Je suis Joseph Fri, développeur et intégrateur de solutions digitales. Mon terrain : les bases de données Oracle, SQL Server et MySQL, jusque sur des serveurs de multinationales du pétrole et des hydrocarbures, et les applications que je conçois et exploite moi-même : ERP hors-ligne, SaaS de boutiques, santé, école, église, CRM.",
+    "J'y ajoute l'intelligence artificielle (agents métier, chatbots, assistants virtuels), l'automatisation des tâches répétitives et la formation de vos équipes, pour que la solution vive bien après ma livraison. Mission, freelance ou projet clé en main, sur place à Abidjan ou 100 % à distance : on commence par votre besoin."
   ],
   pillars: [
     { icon: "🗄️", title: "Données", text: "Oracle, SQL Server, MySQL : des serveurs de multinationales du pétrole aux bases de vos applications." },
@@ -40,11 +43,12 @@ const PROFILE = {
   ],
   values: ["Données fiables, performantes et sécurisées", "Du besoin métier à la mise en production", "IA et automatisation utiles, pas décoratives", "Solutions éprouvées par de vrais utilisateurs"],
   socials: [
-    { label: "GitHub", url: "https://github.com/frijoseph" },
-    { label: "LinkedIn", url: "#" },
-    { label: "WhatsApp", url: "#" },
-    { label: "CV (PDF)", url: "#" }
+    { key: "github", label: "GitHub", url: "https://github.com/frijoseph" },
+    { key: "linkedin", label: "LinkedIn", url: "#" },
+    { key: "facebook", label: "Facebook", url: "#" },
+    { key: "whatsapp", label: "WhatsApp", url: "https://wa.me/2250757961351" }
   ]
+
 };
 
 const STATS = [
@@ -60,6 +64,9 @@ const SERVICES = [
   { icon: "🖥️", title: "Applications métiers sur mesure", text: "ERP, gestion de clinique, d'école, d'église, caisse : des applications web et mobiles complètes, même hors-ligne, pensées pour votre métier." },
   { icon: "🧩", title: "Intégration de solutions digitales", text: "Paiement mobile (Wave, Orange, MTN, Moov), WhatsApp, SMS, e-mail, API : je relie vos outils en un système cohérent et fiable." },
   { icon: "📊", title: "SQL, Data & décisionnel", text: "Modélisation, ETL, entrepôts de données et tableaux de bord pour décider avec des chiffres exacts, pas des fichiers Excel." },
+  { icon: "⚙️", title: "Automatisation des processus", text: "Facturation, relances, rapports, synchronisations : je supprime les tâches répétitives pour que vos équipes se concentrent sur ce qui compte." },
+  { icon: "🎓", title: "Formation & transfert de compétences", text: "Formation de vos équipes à la solution livrée, aux bases de données, à SQL ou à l'IA : vous restez autonomes après ma mission." },
+  { icon: "🌍", title: "Freelance & missions à distance", text: "Sur place à Abidjan ou 100 % en remote : mission ponctuelle, renfort d'équipe ou projet clé en main, avec un suivi clair." },
   { icon: "🏗️", title: "Architecture, audit & conseil", text: "Choix techniques, audit de performance et de sécurité, documentation de référence : je cadre le projet avant qu'il ne coûte cher." }
 ];
 

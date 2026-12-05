@@ -3,10 +3,8 @@ const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt
 const LABELS = { web: "Applications métiers", mobile: "Mobile", ia: "IA / Communication", archi: "Architecture", data: "DBA / Data" };
 const slug = new URLSearchParams(location.search).get("p");
 const i = PROJECTS.findIndex(p => p.slug === slug);
-$("#logo").innerHTML = `<img src="assets/logo-256.png" alt="${esc(PROFILE.name)}">`;
-$("#foot").innerHTML = `© ${new Date().getFullYear()} ${esc(PROFILE.name)} — Illustrations à données fictives, aucun code exposé.`;
 if (i < 0) {
-  $("#page").innerHTML = `<section class="pj"><h1>Projet introuvable</h1><p><a class="btn primary" href="index.html#projets">Voir tous les projets</a></p></section>`;
+  $("#page").innerHTML = `<section class="pj"><h1>Projet introuvable</h1><p><a class="btn primary" href="projets.html">Voir tous les projets</a></p></section>`;
 } else {
   const p = PROJECTS[i], t = p.theme || `t${(i % 6) + 1}`;
   document.title = `${p.title} — ${PROFILE.name}`;
