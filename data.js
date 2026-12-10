@@ -217,7 +217,9 @@ const SKILLS = [
 const TIMELINE = [
   { period: "Aujourd'hui", role: "Fondateur & architecte de solutions", org: "SIVA Technology", text: "Conception, déploiement et exploitation de produits SaaS, ERP, applications mobiles et agents IA utilisés par des milliers de personnes." },
   { period: "Missions DBA", role: "Expert bases de données", org: "Entreprises multinationales · pétrole & hydrocarbures", text: "Implémentation et administration de serveurs Oracle, SQL Server et MySQL : haute disponibilité, sauvegardes, performance et sécurité." },
-  { period: "À compléter", role: "Ton poste précédent", org: "Entreprise", text: "Ajoute ici tes expériences, missions et formations." }
+  { period: "Depuis 2021", role: "Développeur & administrateur systèmes", org: "SATI", text: "Développement d'applications métiers, administration des serveurs et bases de données, et déploiement de solutions pour des clients du secteur pétrolier (PETROCI, Petro Ivoire, TotalEnergies)." },
+  { period: "2020 – 2021", role: "Informatique & support", org: "HL-Impex", text: "Support informatique, maintenance du parc et premières applications de gestion." },
+  { period: "Formation", role: "BTS Informatique (2019) · Licence DAS en cours", org: "UVCI", text: "BTS Informatique, puis Licence en cours à l'Université Virtuelle de Côte d'Ivoire." }
 ];
 
 /* Galerie : photos de toi, d'événements, de ton équipe, de clients... */
