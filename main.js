@@ -24,7 +24,7 @@ const ctaBlock = (title = "Un projet, une mission, une idée&nbsp;?") => `
   </section>`;
 
 /* ---------- Données de rendu ---------- */
-const TECH = ["Oracle", "SQL Server", "MySQL", "PL/SQL", "Flutter", "React", "React Native", "Vue.js", "Laravel", "API REST", "Agents IA", "Chatbots", "Automatisation", "WhatsApp API", "Paystack", "Wave · Orange · MTN · Moov"];
+const TECH = ["Oracle", "SQL Server", "MySQL", "PL/SQL", "Flutter", "React", "React Native", "Node.js", "Vue.js", "Laravel", "API REST", "Agents IA", "Chatbots", "Automatisation", "WhatsApp API", "Paystack", "Wave · Orange · MTN · Moov"];
 const CAPS = [
   { icon: "🗄️", title: "Bases de données", text: "Oracle, SQL Server, MySQL : installation, optimisation, sécurité et sauvegardes, jusque sur des serveurs de multinationales." },
   { icon: "🖥️", title: "Logiciels sur mesure", text: "ERP, SaaS, santé, école, église : applications web et mobiles, même sans connexion." },

@@ -227,7 +227,7 @@ const PROJECTS = [
 const SKILLS = [
   { group: "Bases de données (DBA)", items: ["Oracle (PL/SQL, APEX)", "SQL Server (T-SQL)", "MySQL / MariaDB", "Haute disponibilité & réplication", "Optimisation & indexation", "Sauvegarde, restauration, PRA", "Sécurité, droits & audit"] },
   { group: "IA • Data • Automatisation", items: ["Agents IA métier", "Chatbots & assistants virtuels", "Automatisation des tâches", "Modélisation, ETL & entrepôts de données", "Tableaux de bord décisionnels"] },
-  { group: "Applications métiers", items: ["Flutter (iOS, Android, desktop)", "React & React Native", "Vue.js / Inertia / Livewire", "PHP 8 / Laravel 13", "API REST", "Applications hors-ligne"] },
+  { group: "Applications métiers", items: ["Flutter (iOS, Android, desktop)", "React & React Native", "Node.js", "Vue.js / Inertia / Livewire", "PHP 8 / Laravel 13", "API REST", "Applications hors-ligne"] },
   { group: "Intégration & Produit", items: ["Paiement mobile (Wave, Orange, MTN, Moov, Paystack)", "WhatsApp, SMS, e-mail", "Multi-tenant & SaaS", "Cahiers des charges & ADR", "Déploiement & sécurité"] }
 ];
 
