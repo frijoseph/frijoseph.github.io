@@ -14,6 +14,7 @@ if (i < 0) {
     <h1>${esc(p.title)}</h1>
     <p class="lead">${esc(p.summary)}</p>
     <div class="panel ${t}"><span class="wm">${esc(p.short || p.title.split(" — ")[0])}</span>${MOCKS[p.mock] ? MOCKS[p.mock]() : ""}</div>
+    ${p.captures ? `<div class="pj-caps"><h2>Captures de l'outil <small>(données fictives, anonymisées)</small></h2><div class="caps-grid">${p.captures.map(c => `<figure><img src="${esc(c.src)}" alt="${esc(c.title)}" loading="lazy"><figcaption><b>${esc(c.title)}</b> ${esc(c.note)}</figcaption></figure>`).join("")}</div></div>` : ""}
     <div class="pj-grid">
       <div><h2>Le problème</h2><p>${esc(p.context)}</p><h2>Ma solution</h2><p>${esc(p.solution)}</p></div>
       <div><div class="metric"><b>${esc(p.metric)}</b><span>${esc(p.metricLabel)}</span></div><h2>Résultats</h2><ul class="ticks">${p.results.map(r => `<li>${esc(r)}</li>`).join("")}</ul>

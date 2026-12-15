@@ -174,6 +174,11 @@ const MOCKS = {
     ${chip("📴", "Fonctionne hors ligne", "f1")}${chip("🔒", "PIN & biométrie", "f2")}${chip("🇨🇮", "Pensée pour le F CFA", "f3")}
   </div>`,
 
+  automates_real: () => `<div class="mk-stack">
+    ${win("replica-apex / historique", `<img class="mk-real" src="assets/shots/automates-journal.png" alt="Réplication Oracle / APEX — journal d'une exécution">`, "w-main real")}
+    ${chip("🔄", "Réplication nocturne automatique", "f1")}${chip("🔐", "SHA-256 · mots de passe chiffrés", "f2")}${chip("🖥️", "Installeur Windows (.exe)", "f3")}
+  </div>`,
+
   /* ───────── DBA : parc de serveurs (secteur pétrole & hydrocarbures) ───────── */
   dba: () => `<div class="mk-stack">
     ${win("dba.console / parc-de-serveurs", `<div class="mk-flex">

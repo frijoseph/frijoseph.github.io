@@ -172,6 +172,23 @@ const PROJECTS = [
     shots: []
   },
   {
+    title: "Réplication Oracle / APEX automatisée — Mes automates", mock: "automates_real", short: "Réplication",
+    category: "data",
+    summary: "Un outil Windows qui remplace une routine manuelle : il copie chaque nuit les bases Oracle et les applications APEX de serveurs distants vers des machines virtuelles de test, sans intervention.",
+    metric: "100 %", metricLabel: "automatisé · de la sauvegarde à l'import",
+    context: "Reconstruire un environnement de test Oracle/APEX demandait une longue routine manuelle : récupérer les sauvegardes sur les serveurs, les transférer sur l'hôte Windows, les envoyer dans une machine virtuelle Linux, puis tout réimporter à la main. Long, répétitif et source d'erreurs.",
+    solution: "Application web livrée avec un installeur Windows (aucun Python à installer). On déclare les serveurs sources et les machines virtuelles cibles, puis une tâche par réplication avec sa planification (cron). À chaque exécution : récupération des dernières sauvegardes (dumps Data Pump, exports APEX), téléchargement avec reprise, contrôle d'intégrité SHA-256, envoi vers la cible, suppression et recréation des schémas, import des bases, des workspaces et des applications APEX, puis nettoyage selon la rétention. Journal complet en direct, historique des exécutions, mots de passe chiffrés, accès protégé par mot de passe.",
+    results: ["Réplication de plusieurs schémas, workspaces et applications par tâche", "Reprise des transferts et contrôle SHA-256 à chaque étape", "Planification automatique, journaux et historique consultables", "Installeur Windows : service démarré avec le serveur, sans Python"],
+    tags: ["Oracle", "APEX", "Data Pump", "Python", "SSH", "Automatisation"],
+    captures: [
+      { src: "assets/shots/automates-taches.png", title: "Tâches planifiées", note: "une réplication par serveur, avec sa planification" },
+      { src: "assets/shots/automates-serveurs.png", title: "Serveurs", note: "sources distantes et machines virtuelles cibles" },
+      { src: "assets/shots/automates-historique.png", title: "Historique", note: "statut de chaque exécution" },
+      { src: "assets/shots/automates-journal.png", title: "Journal détaillé", note: "les 5 étapes, de l'export à l'import" }
+    ],
+    shots: []
+  },
+  {
     title: "LABUROTIC — Plateforme de formation & commerce digital", mock: "laburotic_real", short: "LABUROTIC", url: "https://laburotic.com",
     category: "archi",
     summary: "Ebooks, formations, logiciels, matériel et événements vendus par trois moteurs centraux au lieu de dupliquer le code.",

@@ -153,3 +153,11 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 .photos.few .ph .slot img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .photos.few .ph2 .slot img{object-position:68% 40%}
 @media(max-width:700px){.photos.few{grid-template-columns:1fr;grid-auto-rows:340px}}
+
+/* Captures d'un projet (page projet) */
+.pj-caps{margin:2.2rem 0 1rem}.pj-caps h2 small{font-weight:400;font-size:.6em;opacity:.7}
+.caps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1rem}
+.caps-grid figure{margin:0;border:1px solid rgba(128,128,128,.25);border-radius:12px;overflow:hidden;background:#fff}
+.caps-grid img{display:block;width:100%;height:auto}
+.caps-grid figcaption{padding:.6rem .9rem;font-size:.85rem;line-height:1.4}
+.caps-grid figcaption{color:#334155}.caps-grid figcaption b{color:#0f172a}
