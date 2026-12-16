@@ -4,10 +4,20 @@ const LABELS = { web: "Applications métiers", mobile: "Mobile", ia: "IA / Commu
 const slug = new URLSearchParams(location.search).get("p");
 const i = PROJECTS.findIndex(p => p.slug === slug);
 if (i < 0) {
+  document.title = "Projet introuvable — Joseph Fri"; document.head.insertAdjacentHTML("beforeend", '<meta name="robots" content="noindex">');
   $("#page").innerHTML = `<section class="pj"><h1>Projet introuvable</h1><p><a class="btn primary" href="projets.html">Voir tous les projets</a></p></section>`;
 } else {
   const p = PROJECTS[i], t = p.theme || `t${(i % 6) + 1}`;
   document.title = `${p.title} — ${PROFILE.name}`;
+  const setM = (sel, attr, val, mk) => { let e = document.querySelector(sel); if (!e) { e = document.createElement(mk.tag); Object.entries(mk.attrs).forEach(([k, v]) => e.setAttribute(k, v)); document.head.appendChild(e); } e.setAttribute(attr, val); };
+  const pageUrl = PAGES_BASE + "projet.html?p=" + p.slug;
+  setM("meta[name=description]", "content", p.summary, { tag: "meta", attrs: { name: "description" } });
+  setM("link[rel=canonical]", "href", pageUrl, { tag: "link", attrs: { rel: "canonical" } });
+  setM("meta[property=\"og:title\"]", "content", document.title, { tag: "meta", attrs: { property: "og:title" } });
+  setM("meta[property=\"og:description\"]", "content", p.summary, { tag: "meta", attrs: { property: "og:description" } });
+  setM("meta[property=\"og:url\"]", "content", pageUrl, { tag: "meta", attrs: { property: "og:url" } });
+  setM("meta[name=\"twitter:title\"]", "content", document.title, { tag: "meta", attrs: { name: "twitter:title" } });
+  setM("meta[name=\"twitter:description\"]", "content", p.summary, { tag: "meta", attrs: { name: "twitter:description" } });
   $("#page").innerHTML = `
   <section class="pj">
     <p class="cat mono">${esc(LABELS[p.category])}</p>

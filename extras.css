@@ -161,3 +161,12 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 .caps-grid img{display:block;width:100%;height:auto}
 .caps-grid figcaption{padding:.6rem .9rem;font-size:.85rem;line-height:1.4}
 .caps-grid figcaption{color:#334155}.caps-grid figcaption b{color:#0f172a}
+
+/* QR carte de visite (page contact) */
+.qr-card{display:flex;align-items:center;gap:26px;max-width:640px;margin:44px auto 0;padding:22px 26px;border-radius:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-align:left}
+.qr-box{flex:none;width:168px;padding:12px;border-radius:16px;background:#f1e9de;box-shadow:0 0 0 5px rgba(255,90,31,.25)}
+.qr-box svg{display:block;width:100%;height:auto}
+.qr-txt{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.qr-txt b{font-size:1.2rem}
+.qr-txt span{opacity:.85;line-height:1.5}
+@media(max-width:560px){.qr-card{flex-direction:column;text-align:center}.qr-txt{align-items:center}}
